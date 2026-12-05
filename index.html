@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#B83232">
+  <meta name="description" content="Bengkel UIM Online — reservasi servis dan operasional bengkel motor.">
+  <title>Bengkel UIM Online</title>
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+  <div id="preview-banner" class="preview-banner" hidden role="status">
+    <span class="preview-dot" aria-hidden="true"></span>
+    <span><strong>Mode pratinjau</strong> · Data contoh, hanya untuk demo. Perubahan tidak disimpan.</span>
+  </div>
+  <div id="app-shell" class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Navigasi staf"></aside>
+    <main id="main-content" class="main-content" tabindex="-1">
+      <header id="topbar" class="topbar"></header>
+      <section id="view" class="view" aria-live="polite" aria-busy="false">
+        <div class="page-loading"><span class="spinner" aria-hidden="true"></span><span>Memuat aplikasi…</span></div>
+      </section>
+    </main>
+  </div>
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <noscript>Aplikasi ini memerlukan JavaScript untuk berjalan.</noscript>
+</body>
+</html>

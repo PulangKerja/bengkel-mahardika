@@ -176,7 +176,9 @@ tbody tr:hover { background: #FCFAF9; }
 .public-links { display: flex; align-items: center; gap: 8px; }
 .public-links > a:not(.btn) { padding: 8px 9px; color: var(--muted); text-decoration: none; font-family: Georgia, "Times New Roman", serif; font-size: 11px; }
 .public-links > a:not(.btn):hover, .home-footer a:hover { color: var(--primary); }
-.public-links .btn { min-height: 40px; padding: 7px 13px; font-family: Georgia, "Times New Roman", serif; font-size: 11px; }
+.public-links .btn { min-height: 44px; padding: 7px 13px; font-family: Georgia, "Times New Roman", serif; font-size: 11px; }
+.public-links .staff-login-link { color: var(--primary); background: #fff; border-color: #E4C3C0; white-space: nowrap; }
+.public-links .staff-login-link:hover { color: #982929; background: #FFF8F7; border-color: #D7B3B0; }
 .public-page { max-width: 1244px; margin: 0 auto; padding: 18px 22px 50px; }
 .home-section { margin-top: 36px; scroll-margin-top: 18px; }
 .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin: 0 0 15px; }
@@ -698,7 +700,7 @@ tbody tr:hover { background: #FCFAF9; }
   .public-header .brand-name { font-size: 12px; }
   .public-links { gap: 4px; }
   .public-links > a:not(.btn) { display: none; }
-  .public-links .btn { min-height: 38px; padding: 6px 9px; font-size: 10px; }
+  .public-links .btn { min-height: 44px; padding: 6px 9px; font-size: 10px; }
   .hero { grid-template-columns: 1fr; gap: 16px; padding: 16px; }
   .hero-copy { padding: 0; }
   .hero h1 { font-size: 29px; }

@@ -428,7 +428,7 @@
   function publicHeader(home = false) {
     const brand = `<a class="brand" href="#home" aria-label="Bengkel UIM Online, beranda"><img src="icons/icon.svg" alt=""><span class="brand-name">Bengkel UIM Online</span></a>`;
     const links = home
-      ? `<a href="#layanan">Layanan</a><a href="#cara-servis">Cara Servis</a><a href="#kontak">Kontak</a><a class="btn btn-primary" href="#booking">Booking Servis</a>`
+      ? `<a href="#layanan">Layanan</a><a href="#cara-servis">Cara Servis</a><a href="#kontak">Kontak</a><a class="btn staff-login-link" href="#login" aria-label="Masuk ke area staf">Masuk Staf</a><a class="btn btn-primary" href="#booking">Booking Servis</a>`
       : `<a class="btn" href="#portal">Cek status</a><a class="btn btn-primary" href="#booking">Booking Servis</a>`;
     return `<header class="public-header">${brand}<nav class="public-links" aria-label="Menu pelanggan">${links}</nav></header>`;
   }

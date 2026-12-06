@@ -1,4 +1,4 @@
-const CACHE_NAME = "bengkel-uim-shell-v2";
+const CACHE_NAME = "bengkel-uim-shell-v3";
 const APP_SHELL = ["./", "./index.html", "./styles.css", "./config.js", "./app.js", "./manifest.webmanifest", "./icons/icon.svg"];
 
 self.addEventListener("install", event => {
